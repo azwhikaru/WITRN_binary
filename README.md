@@ -181,7 +181,7 @@ WITRN does not define Version in header, but some place within the firmware.
 VERSION_OFFSET = 48 + 2048
 ```
 
-The upper 4 bits of this byte (8 bit) value is major version, while the 4th bit is minor version.
+The upper 4 bits of this byte (8 bit) value is major version, lower 4 bits is minor version.
 
 ## Demo
 
